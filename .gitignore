@@ -1,0 +1,7 @@
+# Large TTS models - can be re-downloaded
+backup/tools/sherpa-onnx-tts/kokoro-multi-lang-v1_1/*.onnx
+backup/tools/sherpa-onnx-tts/kokoro-multi-lang-v1_1/voices.bin
+backup/tools/tts-models/*.tar.bz2
+backup/tools/tts-models/*.zip
+backup/tools/tts-models/*/*.onnx
+backup/tools/sherpa-onnx-tts/runtime/lib/*.so
